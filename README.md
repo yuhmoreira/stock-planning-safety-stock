@@ -88,6 +88,8 @@ pip install -r requirements.txt
 
 Download `online_retail_II.csv` from [Kaggle](https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci), save it in `data/raw` and open `notebooks/stock_planning.ipynb`. The complete run takes about 5 minutes.
 
+The notebook is also on [Kaggle](https://www.kaggle.com/code/moreirarogerson/how-much-to-buy-forecast-and-safety-stock).
+
 ## Limitations
 
 - Sales are not demand. If a product was out of stock in 2011, the lost sale is not in the data.
